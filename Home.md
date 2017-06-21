@@ -1,0 +1,3 @@
+# What is Sculptor?
+Sculptor is a set of tools for generating HTML , CSS and JavaScript dynamically using pure PHP components. This tools allow you to define elements and components and then put them in your considered hierarchy of elements and then render it to HTML.
+Meanwhile this source represents a vast range of components for dynamic conversion of your PHP components to JavaScript and also jQuery components.  
